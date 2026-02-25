@@ -1,0 +1,526 @@
+{
+  "Application": {
+    "Screens": [
+      {
+        "Name": "MenuScreen",
+        "Components": [
+          {
+            "Type": "ScrollWheel",
+            "Name": "menuScrollWheel",
+            "X": 20,
+            "Width": 170,
+            "Height": 240,
+            "SelectedItemOffset": 60,
+            "ItemTemplateName": "MenuIconCustomContainer",
+            "NumberofItems": 5,
+            "InitialElement": 1,
+            "ItemMargin": 10,
+            "Easing": "Cubic",
+            "EasingOption": "Out",
+            "SwipeAcceleration": 1.0,
+            "DragAcceleration": 1.0,
+            "OverShootPercentage": 75
+          },
+          {
+            "Type": "TextArea",
+            "Name": "titleTextArea",
+            "X": 145,
+            "Y": 107,
+            "Width": 65,
+            "Height": 26,
+            "TextId": "__SingleUse_O76Z",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "Fadeable": true
+          }
+        ],
+        "Interactions": [
+          {
+            "InteractionName": "Interaction1",
+            "Trigger": {
+              "Type": "TriggerPhysicalButtonClicked",
+              "ButtonKey": 54
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "scrollDown"
+            }
+          },
+          {
+            "InteractionName": "Interaction2",
+            "Trigger": {
+              "Type": "TriggerPhysicalButtonClicked",
+              "ButtonKey": 52
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "scrollUp"
+            }
+          },
+          {
+            "InteractionName": "Interaction3",
+            "Trigger": {
+              "Type": "TriggerPhysicalButtonClicked",
+              "ButtonKey": 53
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "enter"
+            }
+          },
+          {
+            "InteractionName": "Interaction4",
+            "Trigger": {
+              "Type": "TriggerWhen",
+              "ActionCustomTypeName": "Call MenuScreen goToTemp"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "TemperatureScreen"
+            }
+          },
+          {
+            "InteractionName": "Interaction5",
+            "Trigger": {
+              "Type": "TriggerWhen",
+              "ActionCustomTypeName": "Call MenuScreen goToInfo"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "InfoScreen"
+            }
+          },
+          {
+            "InteractionName": "Interaction6",
+            "Trigger": {
+              "Type": "TriggerWhen",
+              "ActionCustomTypeName": "Call MenuScreen goToWater"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "WaterScreen"
+            }
+          }
+        ],
+        "CustomActions": [
+          {
+            "Name": "goToTemp"
+          },
+          {
+            "Name": "goToWater"
+          },
+          {
+            "Name": "goToTea"
+          },
+          {
+            "Name": "goToSession"
+          },
+          {
+            "Name": "goToInfo"
+          }
+        ]
+      },
+      {
+        "Name": "TemperatureScreen",
+        "Components": [
+          {
+            "Type": "Box",
+            "Name": "alternativebackgroundBox",
+            "Width": 240,
+            "Height": 240,
+            "Color": {
+              "Red": 237,
+              "Green": 28,
+              "Blue": 36
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "alternativeTemperatureTextArea",
+            "X": 74,
+            "Y": 115,
+            "Width": 92,
+            "Height": 46,
+            "TextId": "__SingleUse_TS2R",
+            "TextRotation": "0",
+            "Wildcard1": {
+              "TextId": "__SingleUse_09NX",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "alternativeUnitTextArea",
+            "X": 104,
+            "Y": 166,
+            "Width": 33,
+            "Height": 26,
+            "TextId": "__SingleUse_3KEV",
+            "TextRotation": "0",
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "alternativeTitleTextArea",
+            "X": 28,
+            "Y": 63,
+            "Width": 184,
+            "Height": 52,
+            "TextId": "__SingleUse_WKTR",
+            "TextRotation": "0",
+            "AutoSize": true
+          },
+          {
+            "Type": "Container",
+            "Name": "fillContainer",
+            "Width": 240,
+            "Height": 146,
+            "Components": [
+              {
+                "Type": "Box",
+                "Name": "backgroundBox",
+                "Width": 240,
+                "Height": 240
+              },
+              {
+                "Type": "TextArea",
+                "Name": "temperatureTextArea",
+                "X": 74,
+                "Y": 115,
+                "Width": 92,
+                "Height": 46,
+                "TextId": "__SingleUse_4959",
+                "TextRotation": "0",
+                "Color": {
+                  "Red": 237,
+                  "Green": 28,
+                  "Blue": 36
+                },
+                "Wildcard1": {
+                  "TextId": "__SingleUse_FGEF",
+                  "UseBuffer": true,
+                  "BufferSize": 10
+                }
+              },
+              {
+                "Type": "TextArea",
+                "Name": "unitTextArea",
+                "X": 104,
+                "Y": 166,
+                "Width": 33,
+                "Height": 26,
+                "TextId": "__SingleUse_FO8R",
+                "TextRotation": "0",
+                "Color": {
+                  "Red": 237,
+                  "Green": 28,
+                  "Blue": 36
+                },
+                "AutoSize": true
+              },
+              {
+                "Type": "TextArea",
+                "Name": "titleTextArea",
+                "X": 28,
+                "Y": 63,
+                "Width": 184,
+                "Height": 52,
+                "TextId": "__SingleUse_Z7U1",
+                "TextRotation": "0",
+                "Color": {
+                  "Red": 237,
+                  "Green": 28,
+                  "Blue": 36
+                },
+                "AutoSize": true
+              }
+            ]
+          }
+        ],
+        "Interactions": [
+          {
+            "InteractionName": "BackToMenu",
+            "Trigger": {
+              "Type": "TriggerPhysicalButtonClicked",
+              "ButtonKey": 53
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "MenuScreen"
+            }
+          },
+          {
+            "InteractionName": "IncreaseTemperature",
+            "Trigger": {
+              "Type": "TriggerPhysicalButtonClicked",
+              "ButtonKey": 54
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "increaseTemperature"
+            }
+          },
+          {
+            "InteractionName": "DecreaseTemperature",
+            "Trigger": {
+              "Type": "TriggerPhysicalButtonClicked",
+              "ButtonKey": 52
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "decreaseTemperature"
+            }
+          }
+        ]
+      },
+      {
+        "Name": "WaterScreen",
+        "Components": [
+          {
+            "Type": "ImageProgress",
+            "Name": "waterImageProgress",
+            "X": 62,
+            "Y": 45,
+            "Width": 117,
+            "Height": 150,
+            "FileNameProgress": "water_slider_full.png",
+            "AnchorAtZero": true,
+            "Direction": "Up",
+            "FileNameBackground": "water_slider.png",
+            "IndicatorPositionWidth": 117,
+            "IndicatorPositionHeight": 150,
+            "ProgressRangeMax": 100,
+            "ProgressInitialValue": 40
+          }
+        ],
+        "Interactions": [
+          {
+            "InteractionName": "BackToMenu",
+            "Trigger": {
+              "Type": "TriggerPhysicalButtonClicked",
+              "ButtonKey": 53
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "MenuScreen"
+            }
+          },
+          {
+            "InteractionName": "IncreaseWater",
+            "Trigger": {
+              "Type": "TriggerPhysicalButtonClicked",
+              "ButtonKey": 54
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "increaseWater"
+            }
+          },
+          {
+            "InteractionName": "decreaseWater",
+            "Trigger": {
+              "Type": "TriggerPhysicalButtonClicked",
+              "ButtonKey": 52
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "decreaseWater"
+            }
+          }
+        ]
+      },
+      {
+        "Name": "InfoScreen",
+        "Components": [
+          {
+            "Type": "Box",
+            "Name": "backgroundBox",
+            "Width": 240,
+            "Height": 240,
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "contents3TextArea",
+            "X": 91,
+            "Y": 210,
+            "Width": 59,
+            "Height": 15,
+            "TextId": "__SingleUse_MOA8",
+            "TextRotation": "0",
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "contents2TextArea",
+            "X": 63,
+            "Y": 154,
+            "Width": 115,
+            "Height": 40,
+            "TextId": "__SingleUse_1J14",
+            "TextRotation": "0",
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "title2TextArea",
+            "X": 22,
+            "Y": 128,
+            "Width": 197,
+            "Height": 26,
+            "TextId": "__SingleUse_8KVS",
+            "TextRotation": "0",
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "contentsTextArea",
+            "X": 17,
+            "Y": 58,
+            "Width": 206,
+            "Height": 60,
+            "TextId": "__SingleUse_BF3B",
+            "TextRotation": "0",
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "titleTextArea",
+            "X": 71,
+            "Y": 6,
+            "Width": 98,
+            "Height": 52,
+            "TextId": "__SingleUse_1U5Z",
+            "TextRotation": "0",
+            "AutoSize": true
+          }
+        ],
+        "Interactions": [
+          {
+            "InteractionName": "BackToMenu",
+            "Trigger": {
+              "Type": "TriggerPhysicalButtonClicked",
+              "ButtonKey": 53
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "MenuScreen"
+            }
+          }
+        ]
+      }
+    ],
+    "CustomContainerDefinitions": [
+      {
+        "Name": "MenuIconCustomContainer",
+        "Width": 170,
+        "Height": 100,
+        "Components": [
+          {
+            "Type": "Image",
+            "Name": "iconImage",
+            "Width": 100,
+            "Height": 100,
+            "RelativeFilename": "temp.png"
+          }
+        ],
+        "Interactions": []
+      }
+    ],
+    "Name": "Knob_L8_Demo",
+    "Resolution": {
+      "Width": 240,
+      "Height": 240
+    },
+    "SelectedColorDepth": 16,
+    "StartupScreenName": "MenuScreen",
+    "SelectedStartupLanguage": "GB",
+    "TouchGfxPath": "../Middlewares/ST/touchgfx",
+    "UIPath": ".",
+    "AvailableColorDepths": [
+      16
+    ],
+    "AvailableLCDs": {
+      "16": "LCD16bppSerialFlash"
+    },
+    "AvailableSections": [
+      "ExtFlashSection",
+      "IntFlashSection"
+    ],
+    "AvailableResolutions": [
+      {
+        "Width": 240,
+        "Height": 240
+      }
+    ],
+    "PhysicalButtons": [
+      {
+        "Key": 52,
+        "Name": "4 - Left turn"
+      },
+      {
+        "Key": 53,
+        "Name": "5 - Press"
+      },
+      {
+        "Key": 54,
+        "Name": "6 - Right turn"
+      }
+    ],
+    "FrameworkFeatures": {
+      "LCD16bppSerialFlash": {
+        "Id": "LCD16bppSerialFlash",
+        "Features": [
+          {
+            "Id": "L8Compression",
+            "Features": [
+              {
+                "Id": "RLE",
+                "IsEnabled": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "GenerateAssetsCommand": "make -f simulator/gcc/Makefile assets -j8",
+    "GenerateAssetsCommandOverride": "make -f simulator/gcc/Makefile assets -j8 && ruby addL8RLE.rb",
+    "PostGenerateCommand": "touchgfx update_project --project-file=simulator/msvs/Application.vcxproj",
+    "PostGenerateTargetCommand": "touchgfx update_project",
+    "CompileSimulatorCommand": "make -f simulator/gcc/Makefile -j8",
+    "RunSimulatorCommand": "build\\bin\\simulator.exe",
+    "CompileTargetCommandOverride": "make -f ../gcc/Makefile -j8",
+    "FlashTargetCommandOverride": "ruby ../Loading/Load_OpenBootloader.rb build/bin/target.hex internal",
+    "FlashTargetIntCommandOverride": "",
+    "LandscapeSkinX": 0,
+    "LandscapeSkinY": 0,
+    "PortraitSkinX": 0,
+    "PortraitSkinY": 0,
+    "DisplayOrientation": "Landscape",
+    "Family": "STM32C0",
+    "SubFamily": "STM32C0x1",
+    "Toolchain": "STM32CubeIDE",
+    "Platform": "m0+",
+    "ProjectFile": "../TSDHD-TSS013-1.ioc",
+    "OptionalComponentsRoot": "../Middlewares/ST/touchgfx_components",
+    "OptionalComponents": [],
+    "AdditionalFeatures": []
+  },
+  "Version": "4.25.0",
+  "CreatedBy": "4.25.0"
+}

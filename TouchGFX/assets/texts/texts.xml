@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextDatabase xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="texts.xsd" Version="4.25.0">
+  <Languages>
+    <Language Id="GB" />
+  </Languages>
+  <Texts>
+    <TextGroup Id="Group1">
+      <Text Id="MENU_INFO" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">info</Translation>
+      </Text>
+      <Text Id="MENU_SESSION" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">plan</Translation>
+      </Text>
+      <Text Id="MENU_TEA" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">tea</Translation>
+      </Text>
+      <Text Id="MENU_WATER" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">fill</Translation>
+      </Text>
+      <Text Id="MENU_TEMP" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">heat</Translation>
+      </Text>
+    </TextGroup>
+    <TextGroup Id="Unsorted">
+      <Text Id="__SingleUse_MOA8" Alignment="Center" TypographyId="Tiny">
+        <Translation Language="GB">Ver 0.1</Translation>
+      </Text>
+      <Text Id="__SingleUse_1J14" Alignment="Center" TypographyId="Small">
+        <Translation Language="GB">Nathan XI&#10;@SHU</Translation>
+      </Text>
+      <Text Id="__SingleUse_8KVS" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">Developed by:</Translation>
+      </Text>
+      <Text Id="__SingleUse_BF3B" Alignment="Center" TypographyId="Small">
+        <Translation Language="GB">L8 format bitmaps&#10;Low flash usage&#10;Smooth animation</Translation>
+      </Text>
+      <Text Id="__SingleUse_1U5Z" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">Smart&#10;Kettle</Translation>
+      </Text>
+      <Text Id="__SingleUse_3KEV" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">°C</Translation>
+      </Text>
+      <Text Id="__SingleUse_FO8R" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">°C</Translation>
+      </Text>
+      <Text Id="__SingleUse_WKTR" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">Set&#10;Temperature</Translation>
+      </Text>
+      <Text Id="__SingleUse_09NX" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">70</Translation>
+      </Text>
+      <Text Id="__SingleUse_TS2R" Alignment="Center" TypographyId="Large">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_FGEF" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">70</Translation>
+      </Text>
+      <Text Id="__SingleUse_4959" Alignment="Center" TypographyId="Large">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_Z7U1" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">Set&#10;Temperature</Translation>
+      </Text>
+      <Text Id="__SingleUse_O76Z" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">heat</Translation>
+      </Text>
+    </TextGroup>
+  </Texts>
+  <Typographies>
+    <Typography Id="Tiny" Font="COPRGTL.TTF" Size="15" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" />
+    <Typography Id="Small" Font="COPRGTL.TTF" Size="20" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" />
+    <Typography Id="Default" Font="COPRGTB.TTF" Size="25" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" />
+    <Typography Id="Large" Font="COPRGTB.TTF" Size="45" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" WildcardCharacterRanges="0-9" />
+  </Typographies>
+</TextDatabase>
